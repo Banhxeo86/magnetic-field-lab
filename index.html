@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>자기장 탐구실 | Magnetic Field Lab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Noto+Sans+KR:wght@300;400;700&display=swap" rel="stylesheet">
+    <script type="module" crossorigin src="./assets/index-B6Mj8ado.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BrJP_53P.css">
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="simulationCanvas"></canvas>
+      
+      <div class="ui-overlay">
+        <header>
+          <div class="badge">초등 과학</div>
+          <h1>자기장 탐구실</h1>
+        </header>
+
+        <div id="missionPanel" class="mission-panel glass">
+          <div class="mission-header">
+            <span class="mission-tag">미션</span>
+            <h2 id="missionTitle">자석의 극 찾기</h2>
+          </div>
+          <p id="missionDesc">자석의 어느 부분에 철 가루가 가장 많이 붙는지 관찰해봅시다.</p>
+          <div class="mission-nav">
+            <button id="prevMission" class="btn-icon">←</button>
+            <span id="missionProgress">1 / 4</span>
+            <button id="nextMission" class="btn-icon">→</button>
+          </div>
+        </div>
+
+        <div id="conceptAlert" class="concept-alert">
+          <div class="alert-content">
+            <span class="alert-icon">💡</span>
+            <p id="conceptText"></p>
+          </div>
+        </div>
+
+        <div class="controls-panel glass">
+          <div class="control-group">
+            <label>입자 밀도 (Particle Density)</label>
+            <input type="range" id="densityRange" min="100" max="3000" value="600">
+          </div>
+          <div class="control-group">
+            <label>자석 세기 (Magnetic Strength)</label>
+            <input type="range" id="strengthRange" min="1000" max="10000" value="5000">
+          </div>
+          <div class="control-group">
+            <button id="resetParticles" class="btn-secondary">입자 재배치 (Reset)</button>
+          </div>
+          <div class="control-group">
+            <button id="addMagnet" class="btn-primary">자석 추가 (Add Magnet)</button>
+          </div>
+          <div class="control-group">
+            <button id="addCompass" class="btn-secondary">나침반 추가 (Add Compass)</button>
+          </div>
+          <div class="control-group">
+            <label class="checkbox-container">
+              자기장 시각화 (Field Lines)
+              <input type="checkbox" id="toggleLines">
+              <span class="checkmark"></span>
+            </label>
+          </div>
+          <div class="control-group">
+            <label class="checkbox-container">
+              자기장 세기 (Heatmap)
+              <input type="checkbox" id="toggleHeatmap">
+              <span class="checkmark"></span>
+            </label>
+          </div>
+        </div>
+
+        <div class="info-panel glass">
+          <h3>실험 가이드</h3>
+          <p>자석을 드래그하여 이동시키고, 자기장의 변화를 관찰해보세요.</p>
+          <div class="legend">
+            <div class="legend-item"><span class="pole north">N</span> 북극</div>
+            <div class="legend-item"><span class="pole south">S</span> 남극</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
